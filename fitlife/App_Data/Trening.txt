@@ -1,0 +1,10 @@
+1|Bench Press|Grudi|Srednje|4 serije x 10 ponavljanja
+2|Incline Bench Press|Grudi|Srednje|4 serije x 12 ponavljanja
+3|Cable Fly|Grudi|Lako|3 serije x 15 ponavljanja
+4|Sklek|Grudi|Lako|3 serije x 20 ponavljanja
+5|Cucanj|Noge|Tesko|4 serije x 10 ponavljanja
+6|Iskorak|Noge|Srednje|4 serije x 12 ponavljanja
+7|Leg Press|Noge|Srednje|4 serije x 10 ponavljanja
+8|Zatezanje|Ledja|Tesko|4 serije x 8 ponavljanja
+9|Lat Pulldown|Ledja|Srednje|4 serije x 12 ponavljanja
+10|Arnold Press|Ramena|Srednje|4 serije x 10 ponavljanja

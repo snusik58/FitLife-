@@ -1,0 +1,10 @@
+1|Ovsena kasa|Proteinska|Dorucak|350
+2|Pilece belo meso|Visoko proteinska|Rucak|420
+3|Tunjevina sa povrcem|Niskokalorijska|Rucak|280
+4|Proteinski sejk|Proteinska|Uzina|200
+5|Jaja sa povrcem|Proteinska|Dorucak|310
+6|Integralni hleb sa kikiriki puterom|Energetska|Dorucak|380
+7|Losos sa pirincem|Visoko proteinska|Rucak|520
+8|Grckijogurt sa vocem|Proteinska|Uzina|180
+9|Brokoli sa piletinom|Niskokalorijska|Vecera|290
+10|Banana smoothie|Energetska|Uzina|220
